@@ -7,7 +7,7 @@ How to run our training on HPC-cluster:
 * Login to DTU HPC-cluster (https://www.hpc.dtu.dk/?page_id=2501)
   * run `ssh s212648@login2.hpc.dtu.dk` (with your student number)
   * run `linuxsh`
-* Git clone repo
+* Git clone this repo
 * Change wkdir to git folder (`cd asteriod`)
 * Create virtual environment
   * run `module load python3/3.9.10`
