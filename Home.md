@@ -32,3 +32,4 @@ https://gitlab.com/schiotz/jupyter-DTU-databar
 
 * reload trained model to .pth file 
   * run 'Reload_dprnnmodel.py' 
+* then follow the test step in README like SVoice 
