@@ -27,3 +27,8 @@ https://gitlab.com/schiotz/jupyter-DTU-databar
 * Edit the .sh file with the command line options you need for the run
 * Submit job to cluster (https://www.hpc.dtu.dk/?page_id=1416)
   * `bsub < job.sh`
+
+#### After training
+
+* reload trained model to .pth file 
+  * run 'Reload_dprnnmodel.py' 
